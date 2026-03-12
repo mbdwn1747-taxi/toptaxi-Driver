@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ride_sharing_user_app
 
 A ride sharing Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# toptaxi-Driver
+>>>>>>> 22636e1c9a86bc40febde28d6ad0b39fb39cf246
